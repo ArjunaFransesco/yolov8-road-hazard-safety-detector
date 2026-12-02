@@ -133,3 +133,4 @@ jupyter notebook notebooks/road_hazard_detection_cv.ipynb
 
 
 <!-- Last Maintenance Audit: 2026-12-02 -->
+<!-- Audit Sync: 09:01:13.304985 #15 -->
